@@ -9,24 +9,24 @@
 - it should return 6.25 when multiplying 2.5 and 2.5
 
 ## Describe Min
-- it should return the first when two numbers are equal 
-- it should return  first when second is greater than first 
-- it should return  second when and second is lesser than first
+- it should return the 6 when 6 and 6 numbers are equal. 
+- it should return 9 when 9 is greater than 7. 
+- it should return 3 when 3 is smaller than 5.
 
 ## Describe Max
-- it should return the first when two are numbers are same 
-- it should return first when second is lesser than first
-- it should return second when second is greater than first
+- it should return 1 when 1 and 1 both the numbers are same 
+- it should return 6 when 6 and 3. when the second number is smaller
+- it should return 8 when 5 and 8. when second number is greater than first.
 
 ## Describe Head
-- It should return null when array is empty
-- It should return first string when string, array, number is taken
-- It should return number when number, string, array is taken
+- It should return 0 when array is empty
+- It should return first dhruv when dhruv, ad, 7 is taken
+- It should return 9 when 9, jithu, DA is taken
 
 ##  Describe Tail
-- It should return null when array is empty
-- It should return number when string, array, number is taken
-- It should return string when string, array, number is taken
+- It should return 0 when array is empty
+- It should return 9 when dhruv, ik,9 is taken
+- It should return raju when raju, zm, 6 is taken
 
 ## Describe Mid
 - It should return 8 when the array is [2, 8, 7]
@@ -49,7 +49,7 @@
 - It should return 4 when the array is [-7, -6, 4]
 
 ## Describe Merge
-- It should return another array when any of arrays are empty
-- It should return null when both both the array is empty
+- It should return [7,4] when the arrays are [7,4] and [7,4]
+- It should return 0 when both the array are empty
 - It should return [2,4,6,8,3] when merging [2,6,3] and [4,8]  
   
