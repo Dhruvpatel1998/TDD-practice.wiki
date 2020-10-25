@@ -48,6 +48,11 @@
 - It should return 5 when the array is [5, 4, 3]
 - It should return 4 when the array is [-7, -6, 4]
 
+## Describe smallest
+- It should return null when the array is empty
+- It should return 3 when the array is [7,3,9]
+- It should return -5 when the array is [-1,9,-5]
+
 ## Describe Merge
 - It should return [7,4] when the arrays are [7,4] and [7,4]
 - It should return NULL when both the array are empty
