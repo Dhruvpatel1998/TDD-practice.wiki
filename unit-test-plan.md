@@ -50,6 +50,6 @@
 
 ## Describe Merge
 - It should return [7,4] when the arrays are [7,4] and [7,4]
-- It should return 0 when both the array are empty
+- It should return NULL when both the array are empty
 - It should return [2,4,6,8,3] when merging [2,6,3] and [4,8]  
   
